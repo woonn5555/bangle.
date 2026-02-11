@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>เว็บไซต์แนะนำกำไลข้อมือสำหรับผู้หญิง</title>
+
+<style>
+    body{
+        margin:0;
+        font-family: Arial, sans-serif;
+        background-color:#eeeeee;
+    }
+
+    /* ===== หัวเว็บสี่เหลี่ยม ===== */
+    .header{
+        width:100%;
+        background-color:#d9d9d9;
+        padding:20px 40px;
+        box-sizing:border-box;
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        box-shadow:0 4px 8px rgba(0,0,0,0.15);
+    }
+
+    /* เมนูฝั่งซ้าย */
+    .menu a{
+        text-decoration:none;
+        color:#333;
+        font-weight:bold;
+        margin-right:20px;
+        padding:8px 14px;
+        background-color:#f5f5f5;
+        border-radius:4px;
+    }
+
+    .menu a:hover{
+        background-color:#bfbfbf;
+    }
+
+    /* ชื่อเว็บฝั่งขวา */
+    .site-name{
+        font-size:20px;
+        font-weight:bold;
+        color:#444;
+    }
+</style>
+</head>
+
+<body>
+
+<!-- ===== Header ===== -->
+<div class="header">
+
+     <!-- ขวามือ : ชื่อเว็บไซต์ -->
+    <div class="site-name">
+        เว็บไซต์แนะนำกำไลข้อมือสำหรับผู้หญิง
+    </div>
+
+    <!-- ซ้ายมือ : เมนู -->
+    <div class="menu">
+        <a href="index.html">หน้าหลัก</a>
+        <a href="products.html">สินค้า</a>
+        <a href="about.html">เกี่ยวกับเรา</a>
+    </div>
+
+</div>
+<style>
+    body{
+        margin:0;
+        font-family: Arial, sans-serif;
+        background-color:#eeeeee;
+    }
+
+    /* กรอบรูปขนาดใหญ่ */
+    .image-frame{
+        width:90%;
+        max-width:1200px;
+        margin:40px auto;
+        background-color:#ffffff;
+        border:4px solid #cccccc;   /* เส้นกรอบ */
+        padding:15px;
+        box-shadow:0 5px 12px rgba(0,0,0,0.15);
+    }
+
+    .image-frame img{
+        width:100%;
+        height:500px;
+        object-fit:cover;
+        display:block;
+    }
+</style>
+
+<!-- ===== กรอบรูป ===== -->
+<div class="image-frame">
+    <img src="629202593_914125864363587_1509616216055381605_n.jpg"
+         alt="กำไลข้อมือสำหรับผู้หญิง">
+</div>
+
+<style>
+    /* กล่องเมนู */
+    .menu-box{
+        width:90%;
+        max-width:1200px;
+        margin:30px auto;
+        background-color:#d9d9d9;
+        padding:15px;
+        box-shadow:0 3px 8px rgba(0,0,0,0.15);
+    }
+
+    /* ชื่อเมนู */
+    .menu-title{
+        font-size:18px;
+        font-weight:bold;
+        color:#444;
+        margin-bottom:10px;
+    }
+
+    /* แถบเมนู */
+    .menu-list{
+        display:flex;
+        gap:20px;
+    }
+
+    .menu-list a{
+        text-decoration:none;
+        color:#333;
+        background-color:#f5f5f5;
+        padding:10px 20px;
+        font-weight:bold;
+        border-radius:4px;
+    }
+
+    .menu-list a:hover{
+        background-color:#bfbfbf;
+    }
+</style>
+
+<!-- ===== เมนู ===== -->
+<div class="menu-box">
+    <div class="menu-title">เมนู</div>
+
+    <div class="menu-list">
+        <a href="products.html">สินค้า</a>
+        <a href="recommend.html">สินค้าแนะนำ</a>
+        <a href="all-products.html">ทั้งหมด</a>
+    </div>
+</div>
+
+<style>
+    /* กล่องรวมรูป */
+    .image-grid{
+        width:90%;
+        max-width:1200px;
+        margin:30px auto;
+        display:grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap:20px;
+    }
+
+    /* กล่องรูปแต่ละกล่อง */
+    .image-card{
+        background-color:#ffffff;
+        padding:10px;
+        box-shadow:0 3px 8px rgba(0,0,0,0.15);
+        text-align:center;
+    }
+
+    .image-card img{
+        width:100%;
+        height:180px;   /* ไม่ใหญ่ */
+        object-fit:cover;
+        display:block;
+    }
+
+    .image-card p{
+        margin:8px 0 0;
+        font-size:14px;
+        color:#444;
+    }
+</style>
+
+<style>
+/* กล่องรวม */
+.image-layout{
+    width:90%;
+    max-width:1200px;
+    margin:40px auto;
+    display:flex;
+    gap:25px;
+}
+
+/* รูปใหญ่ซ้าย */
+.big-image{
+    flex:2;
+}
+
+.big-image img{
+    width:100%;
+    height:420px;
+    object-fit:cover;
+    border-radius:16px;
+    box-shadow:0 6px 15px rgba(0,0,0,0.15);
+}
+
+/* รูปเล็กขวา */
+.side-images{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.side-images img{
+    width:100%;
+    height:130px;
+    object-fit:cover;
+    border-radius:14px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+}
+</style>
+
+<!-- ===== โครงรูป ===== -->
+<div class="image-layout">
+
+    <!-- รูปใหญ่ -->
+    <div class="big-image">
+        <img src="625012817_911551361287704_6732663265058420019_n.jpg">
+    </div>
+
+    <!-- รูปเล็ก 3 รูป -->
+    <div class="side-images">
+        <img src="625355680_911544414621732_4748118281976832552_n.jpg">
+        <img src="624708242_911551411287699_327859932461585536_n.jpg">
+        <img src="624282785_911544451288395_1420176278077183744_n.jpg">
+    </div>
+
+</div>
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>กำไลสีตามวันเกิด</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f2f2f2;
+}
+
+/* ===== กรอบเมนูรวม ===== */
+.birthday-menu-wrapper{
+    width:90%;
+    max-width:1300px;
+    margin:50px auto;
+    background:#ffffff;
+    padding:35px;
+    border-radius:22px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* หัวข้อ */
+.birthday-menu-wrapper h2{
+    margin-bottom:30px;
+    font-size:30px;
+    color:#444;
+}
+
+/* ===== เมนูแนวนอน ===== */
+.birthday-menu{
+    list-style:none;
+    margin:0;
+    padding:0;
+    display:flex;
+    gap:18px;
+}
+
+/* ปุ่มแต่ละวัน */
+.birthday-menu a{
+    flex:1;
+    text-align:center;
+    padding:18px 0;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:16px;
+    color:#333;
+    border-radius:16px;
+    box-shadow:0 5px 12px rgba(0,0,0,0.12);
+    transition:0.3s;
+}
+
+.birthday-menu a:hover{
+    transform:translateY(-5px);
+    box-shadow:0 10px 22px rgba(0,0,0,0.18);
+}
+
+/* สีพาสเทลแต่ละวัน */
+.mon{background:#fff1f1;}
+.tue{background:#ffe6cc;}
+.wed{background:#f3ffe6;}
+.thu{background:#e6f0ff;}
+.fri{background:#fff0fa;}
+.sat{background:#f2f2f2;}
+.sun{background:#fff8e1;}
+</style>
+</head>
+
+<body>
+
+<!-- ===== เมนูกำไลสีตามวันเกิด ===== -->
+<div class="birthday-menu-wrapper">
+
+    <h2>กำไลสีตามวันเกิด</h2>
+
+    <ul class="birthday-menu">
+        <li><a href="monday.html" class="mon">วันจันทร์</a></li>
+        <li><a href="tuesday.html" class="tue">วันอังคาร</a></li>
+        <li><a href="wednesday.html" class="wed">วันพุธ</a></li>
+        <li><a href="thursday.html" class="thu">วันพฤหัสบดี</a></li>
+        <li><a href="friday.html" class="fri">วันศุกร์</a></li>
+        <li><a href="saturday.html" class="sat">วันเสาร์</a></li>
+        <li><a href="sunday.html" class="sun">วันอาทิตย์</a></li>
+    </ul>
+
+<style>
+.image-layout{
+    width:90%;
+    max-width:1100px;
+    margin:60px auto;
+    display:flex;
+    gap:30px;
+}
+
+/* ซ้าย : 3 รูปเล็ก */
+.left-images{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+.left-images img{
+    width:100%;
+    height:110px;
+    object-fit:cover;
+    border-radius:14px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.14);
+}
+
+/* ขวา : รูปกลาง */
+.right-image{
+    flex:1.3;
+}
+
+.right-image img{
+    width:100%;
+    height:360px;
+    object-fit:cover;
+    border-radius:18px;
+    box-shadow:0 6px 16px rgba(0,0,0,0.16);
+}
+</style>
+
+<div class="image-layout">
+
+    <!-- ซ้าย : รูปเล็ก 3 รูป -->
+    <div class="left-images">
+        <img src="627800346_914126211030219_2949518517345457157_n.jpg" alt="">
+        <img src="627771456_914126307696876_8337910635780361855_n.jpg" alt="">
+        <img src="627049217_914126157696891_8248097796848490037_n.jpg" alt="">
+    </div>
+
+    <!-- ขวา : รูปกลาง -->
+    <div class="right-image">
+        <img src="627369882_914126047696902_7452833957409561571_n.jpg" alt="">
+    </div>
+
+</div>
+
+
+
+</body>
+</html>
